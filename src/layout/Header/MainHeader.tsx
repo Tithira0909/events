@@ -3,7 +3,7 @@ import React,{ useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import MenuItem from "./MenuItem";
 import navData from "../../jsonData/nav.json";
-import logo from "/assets/img/icon/logo.svg";
+import logo from "/assets/img/icon/mk-logo.jpeg";
 import HeaderSideBar from "./HeaderSideBar";
 
 interface NavItem {
@@ -22,7 +22,7 @@ const MainHeader: React.FC = () => {
       {/* Left Section */}
       <div className="tm-main-header-left">
         <Link className="tm-site_branding" to="/">
-          <img src={logo} alt="Logo" />
+          <img src={logo} alt="MK Event & Media Solutions Logo" />
         </Link>
       </div>
 

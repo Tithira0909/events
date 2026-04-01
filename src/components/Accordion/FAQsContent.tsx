@@ -38,6 +38,7 @@ const FAQsContent: React.FC = () => {
                 className="accordion custom-accordion style2"
                 id="accordionExample"
               >
+                {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
                 {faqData.map((faq: any) => (
                   <div className="accordion-item" key={faq.id}>
                     <h2 className="accordion-header">
