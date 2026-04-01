@@ -1,7 +1,7 @@
 import React from "react";
 import SubscribeForm from "./SubscribeForm";
 
-import logo from "/assets/img/icon/logo.svg";
+import logo from "/assets/img/icon/mk-logo.jpeg";
 
 const FooterAbout: React.FC = () => {
   const companyLogo = {
@@ -13,7 +13,7 @@ const FooterAbout: React.FC = () => {
       <div className="footer__about">
         <img
           src={logo}
-          alt="Company Logo"
+          alt="MK Event & Media Solutions Logo"
           className="footer__logo"
           loading="lazy"
         />

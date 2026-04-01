@@ -36,6 +36,7 @@ const AnimateOnScroll: React.FC<AnimateOnScrollProps> = ({
     () => {
       if (!el.current) return;
 
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       let fromVars: Record<string, any> = {};
       switch (animationType) {
         case "fade-up":
