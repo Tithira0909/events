@@ -1,0 +1,86 @@
+[
+    {
+        "title": "Home",
+        "path": "/",
+        "submenu": [
+            {
+                "title": "Creative Conference",
+                "path": "/"
+            },
+            {
+                "title": "Online Conference",
+                "path": "/online-conference?h=type-2"
+            },
+            {
+                "title": "Educational Conference",
+                "path": "/educational-conference?h=type-3"
+            }
+        ]
+    },
+    {
+        "title": "Pages",
+        "path": "#",
+        "submenu": [
+            {
+                "title": "About",
+                "path": "/about-us"
+            },
+            {
+                "title": "Services",
+                "path": "/services"
+            },
+            {
+                "title": "Speaker",
+                "path": "/speaker"
+            },
+            {
+                "title": "Pricing",
+                "path": "/pricing"
+            },
+            {
+                "title": "FAQ",
+                "path": "/faq"
+            },
+            {
+                "title": "Coming Soon",
+                "path": "/coming-soon"
+            },
+            {
+                "title": "404 Page",
+                "path": "/404"
+            }
+        ]
+    },
+    {
+        "title": "Blog",
+        "path": "/blog",
+        "submenu": [
+            {
+                "title": "Blog",
+                "path": "/blog"
+            },
+            {
+                "title": "Blog Standard",
+                "path": "/blog-standard"
+            }
+        ]
+    },
+    {
+        "title": "Events",
+        "path": "/events",
+        "submenu": [
+            {
+                "title": "Event",
+                "path": "/events"
+            },
+            {
+                "title": "Event Grid",
+                "path": "/events-grid"
+            }
+        ]
+    },
+    {
+        "title": "Contact",
+        "path": "/contact-us"
+    }
+]

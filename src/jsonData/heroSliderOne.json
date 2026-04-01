@@ -1,0 +1,47 @@
+[
+    {
+        "title": [
+            "Creative",
+            "Conference"
+        ],
+        "image": "assets/img/hero/creative-conference.png",
+        "speaker": {
+            "name": "Sophia Martinez",
+            "role": "Creative Artist",
+            "avatar": "assets/img/hero/avatar.png"
+        },
+        "date": "Mar 25",
+        "time": "2025 . 10.00AM",
+        "location": "612-7 Roanoke Rd, Toronto, ON M3A 1E3, Canada"
+    },
+    {
+        "title": [
+            "DESIGNING",
+            "THE FUTURE"
+        ],
+        "image": "assets/img/hero/creative-conference-two.png",
+        "speaker": {
+            "name": "Sophia Martinez",
+            "role": "Creative Artist",
+            "avatar": "assets/img/hero/avatar.png"
+        },
+        "date": "Mar 25",
+        "time": "2025 . 10.00AM",
+        "location": "612-7 Roanoke Rd, Toronto, ON M3A 1E3, Canada"
+    },
+    {
+        "title": [
+            "Innovation",
+            "CONFERENCE"
+        ],
+        "image": "assets/img/hero/creative-conference-three.png",
+        "speaker": {
+            "name": "Sophia Martinez",
+            "role": "Creative Artist",
+            "avatar": "assets/img/hero/avatar.png"
+        },
+        "date": "Mar 25",
+        "time": "2025 . 10.00AM",
+        "location": "612-7 Roanoke Rd, Toronto, ON M3A 1E3, Canada"
+    }
+]
